@@ -26,9 +26,9 @@ interface PaymentMethodDef {
 }
 
 const VALID_METHOD_TYPES = ['crypto', 'paypal', 'bank_transfer', 'other'] as const;
-const VALID_NETWORKS = ['bitcoin', 'ethereum', 'usdt_erc20', 'usdt_trc20', 'litecoin', 'monero', 'solana', 'lightning'] as const;
+const VALID_NETWORKS = ['bitcoin', 'ethereum', 'usdt_erc20', 'usdt_trc20', 'litecoin', 'monero', 'nano', 'solana', 'lightning'] as const;
 
-function validatePaymentMethod(method: any): method is PaymentMethodDef {
+export function validatePaymentMethod(method: any): method is PaymentMethodDef {
   if (!method || typeof method !== 'object') return false;
   if (typeof method.id !== 'string' || !method.id) return false;
   if (!VALID_METHOD_TYPES.includes(method.type)) return false;

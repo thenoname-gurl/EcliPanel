@@ -219,6 +219,7 @@ export default function CheckoutPage() {
     ethereum: "ethereum",
     litecoin: "litecoin",
     monero: "monero",
+    nano: "nano",
   }
 
   const getWalletUri = (network: string, address: string): string | null => {
