@@ -41,6 +41,7 @@ const NETWORK_OPTIONS = [
   { value: "usdt_trc20", label: "USDT (TRC-20)" },
   { value: "litecoin", label: "Litecoin (LTC)" },
   { value: "monero", label: "Monero (XMR)" },
+  { value: "nano", label: "Nano (XNO)" },
   { value: "solana", label: "Solana (SOL)" },
   { value: "lightning", label: "Lightning Network" },
 ]
