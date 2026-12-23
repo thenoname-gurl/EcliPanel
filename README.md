@@ -1,3 +1,13 @@
+# ⚠️ This repository is no longer maintained or updated and may contain security vulnerabilities.
+
+Ecli.app has switched to a custom fork called **Ecli Platform** (https://git.ecli.app/ecli.app/platform), which addresses numerous security vulnerabilities, fixes bugs, improves usability, and introduces many new features.
+
+**Ecli Platform** is planned to become source-available in **2028**, following the same approach as EcliPanel.
+
+# ⚠️ ALL BUG AND SECURITY BOUNTIES ARE SUSPENDED UNLESS THE REPORTED VULNERABILITIES CAN BE REPRODUCED ON ECLI.APP PRODUCTION SERVERS.
+
+<br>
+
 <p align="center">
   <img src="./eclipanel.png" alt="EcliPanel" width="640" />
 </p>
